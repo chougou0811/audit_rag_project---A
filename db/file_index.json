@@ -1,0 +1,134 @@
+[
+  {
+    "filename": "audit_inventory_controls.txt",
+    "saved_path": "E:\\Ai\\audit_rag_project\\data\\raw\\audit_inventory_controls.txt",
+    "content_md5": "948b8f01eb3d22b0806af94fe3527e1b",
+    "chunk_count": 1,
+    "metadata": {
+      "doc_type": "制度文件",
+      "department": "审计部",
+      "year": "2026",
+      "operator": "admin"
+    }
+  },
+  {
+    "filename": "关于印发《重庆大学博士、硕士学位论文评阅管理办法（2024年修订）》的通知.pdf",
+    "saved_path": "E:\\Ai\\audit_rag_project\\data\\raw\\关于印发《重庆大学博士、硕士学位论文评阅管理办法（2024年修订）》的通知.pdf",
+    "content_md5": "b34f589c4fbbb58e05ad1e06f233fb38",
+    "chunk_count": 25,
+    "metadata": {
+      "doc_type": "制度文件",
+      "department": "重庆大学",
+      "year": "2026",
+      "operator": "admin"
+    }
+  },
+  {
+    "filename": "乐山市基本公共服务领域市与县（市、区） 共同财政事权和支出责任划分改革方案.docx",
+    "saved_path": "E:\\Ai\\audit_rag_project\\data\\raw\\乐山市基本公共服务领域市与县（市、区） 共同财政事权和支出责任划分改革方案.docx",
+    "content_md5": "4fe9a8677b18c44bbc6395bbc58a60a3",
+    "chunk_count": 9,
+    "metadata": {
+      "doc_type": "制度文件",
+      "department": "乐山市人民政府",
+      "year": "2026",
+      "operator": "admin"
+    }
+  },
+  {
+    "filename": "国务院国有资产监督管理委员会令第25号 地方国有资产监管工作指导监督办法.docx",
+    "saved_path": "E:\\Ai\\audit_rag_project\\data\\raw\\国务院国有资产监督管理委员会令第25号 地方国有资产监管工作指导监督办法.docx",
+    "content_md5": "f92aa158a1cebd419c1561f10b056c4c",
+    "chunk_count": 5,
+    "metadata": {
+      "doc_type": "制度文件",
+      "department": "审计部",
+      "year": "2026",
+      "operator": "admin"
+    }
+  },
+  {
+    "filename": "市级“公物仓”管理暂行办法.docx",
+    "saved_path": "E:\\Ai\\audit_rag_project\\data\\raw\\市级“公物仓”管理暂行办法.docx",
+    "content_md5": "a5a96a315e5a33f94344aedfaa958853",
+    "chunk_count": 17,
+    "metadata": {
+      "doc_type": "制度文件",
+      "department": "审计部",
+      "year": "2026",
+      "operator": "admin"
+    }
+  },
+  {
+    "filename": "国资国企监管制度汇编（2023.3）.pdf",
+    "saved_path": "E:\\Ai\\audit_rag_project\\data\\raw\\国资国企监管制度汇编（2023.3）.pdf",
+    "content_md5": "cb7fb75c44fa4ed6577b515dd24657c5",
+    "chunk_count": 317,
+    "metadata": {
+      "doc_type": "制度文件",
+      "department": "审计部",
+      "year": "2026",
+      "operator": "admin"
+    }
+  },
+  {
+    "filename": "国资国企监管制度汇编（2024.4）.pdf",
+    "saved_path": "E:\\Ai\\audit_rag_project\\data\\raw\\国资国企监管制度汇编（2024.4）.pdf",
+    "content_md5": "18f1138ef561c60d4c56c2d2c0524697",
+    "chunk_count": 50,
+    "metadata": {
+      "doc_type": "制度文件",
+      "department": "审计部",
+      "year": "2026",
+      "operator": "admin"
+    }
+  },
+  {
+    "filename": "9# 财政部关于印发《地方政府专项债券用途调整操作指引》的通知-2021年9月.docx",
+    "saved_path": "E:\\Ai\\audit_rag_project\\data\\raw\\9# 财政部关于印发《地方政府专项债券用途调整操作指引》的通知-2021年9月.docx",
+    "content_md5": "2094f383a81182ab5ace686e29dfebaf",
+    "chunk_count": 4,
+    "metadata": {
+      "doc_type": "制度文件",
+      "department": "审计部",
+      "year": "2026",
+      "operator": "admin"
+    }
+  },
+  {
+    "filename": "7# 财政部关于印发《地方政府债券发行管理办法》的通知-2020年12月.docx",
+    "saved_path": "E:\\Ai\\audit_rag_project\\data\\raw\\7# 财政部关于印发《地方政府债券发行管理办法》的通知-2020年12月.docx",
+    "content_md5": "2ec5eec881ba51d6f7302c73bf997c32",
+    "chunk_count": 5,
+    "metadata": {
+      "doc_type": "制度文件",
+      "department": "审计部",
+      "year": "2026",
+      "operator": "admin"
+    }
+  },
+  {
+    "filename": "6# 财政部关于印发《地方政府专项债务预算管理办法》的通知-2016年11月.docx",
+    "saved_path": "E:\\Ai\\audit_rag_project\\data\\raw\\6# 财政部关于印发《地方政府专项债务预算管理办法》的通知-2016年11月.docx",
+    "content_md5": "b62f3b4510aad63c04253a16fae6501a",
+    "chunk_count": 5,
+    "metadata": {
+      "doc_type": "制度文件",
+      "department": "审计部",
+      "year": "2026",
+      "operator": "admin"
+    }
+  },
+  {
+    "filename": "面向数据流的本地差分隐私协议的细粒度操纵攻击.pdf",
+    "saved_path": "D:\\program\\audit_rag_project\\data\\raw\\面向数据流的本地差分隐私协议的细粒度操纵攻击.pdf",
+    "content_md5": "92ce2ec60cda70ed74585d34ee573492",
+    "chunk_count": 101,
+    "metadata": {
+      "doc_type": "制度文件",
+      "department": "审计部",
+      "year": "2026",
+      "operator": "admin"
+    }
+  }
+]

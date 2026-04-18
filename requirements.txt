@@ -1,0 +1,11 @@
+streamlit
+fastapi
+uvicorn
+langchain-core
+langchain-community
+langchain-chroma
+langchain-text-splitters
+chromadb
+pypdf
+python-docx
+pytest
